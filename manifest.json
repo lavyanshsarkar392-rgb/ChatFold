@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "ChatFold",
   "version": "0.1.4",
-  "description": "? ChatGPT ?????????????????????",
+  "description": "折叠 ChatGPT 回答中的标题，标记重点，在本地隐藏不需要的文字。",
   "permissions": [
     "storage"
   ],
