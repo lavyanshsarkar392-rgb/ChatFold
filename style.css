@@ -1,0 +1,27 @@
+.cf-box{position:relative;border:1.5px dashed color-mix(in srgb,currentColor 62%,#6085ad);border-radius:18px;margin:1.2em 36px 1.2em 9px;padding:16px 17px;min-width:0;overflow-wrap:anywhere}
+.cf-box :is(h1,h2,h3,h4,h5,h6){position:relative;cursor:pointer;padding-left:19px}
+.cf-box> :first-child{margin-top:0!important;padding-left:0!important}
+.cf-box [hidden],.cf-palette[hidden]{display:none!important}
+.cf-box>.cf-folded{margin-bottom:0!important}
+.cf-box .cf-arrow{position:absolute;left:0;top:.35em;color:inherit;background:transparent;border:none;padding:0;width:14px;height:14px;cursor:pointer}
+.cf-box> :first-child>.cf-arrow{left:-26px;width:16px;height:16px}
+.cf-arrow:before{content:"";display:block;background:currentColor;width:100%;height:100%;clip-path:polygon(8% 10%,92% 10%,50% 88%)}
+.cf-arrow[aria-expanded=false]{transform:rotate(-90deg)}
+.cf-tools{position:absolute;bottom:0;left:100%;padding:2px 0 2px 6px;display:flex;flex-direction:column;visibility:hidden;z-index:5}
+.cf-box:hover>.cf-tools,.cf-box:has(:focus-visible)>.cf-tools{visibility:visible}
+.cf-tools button,.cf-palette button{display:grid;place-items:center;width:29px;height:29px;padding:0;border:0;background:transparent;color:inherit;border-radius:7px;cursor:pointer;font:19px system-ui}
+.cf-tools button:disabled{opacity:.28;cursor:default}
+.cf-tools button:hover,.cf-palette button:hover{background:#8999ac36}
+.cf-palette{position:fixed;display:flex;padding:5px;border:1px solid #8885;border-radius:12px;background:Canvas;color:CanvasText;box-shadow:0 4px 18px #0002;z-index:2147483647}
+.cf-palette button:last-child{font-size:13px;width:40px}
+.cf-palette i{display:block;width:19px;height:19px;border-radius:50%;border:1px solid #0002}
+.cf-box .cf-ink{background:var(--ink);color:inherit;border-radius:3px}
+.cf-box .cf-empty{display:none!important}
+.cf-box :is(pre,table){max-width:100%;overflow-x:auto}
+
+.cf-box [role=heading][aria-level]{position:relative;cursor:pointer}.cf-box{border:1.5px dashed #758aa4!important}.cf-box [hidden]{display:none!important}
+.cf-box .cf-title-wrap{position:relative;cursor:pointer}.cf-box .cf-title-wrap :is(h1,h2,h3,h4,h5,h6){margin:0!important;padding:0!important}
+.cf-box .cf-numbered{position:relative;cursor:pointer;padding-left:19px}
+.cf-preview{outline:2px dashed #16a394!important;cursor:crosshair!important}
+.cf-hint{position:fixed;top:12px;left:50%;transform:translateX(-50%);background:#17544e;color:white;padding:10px 20px;border-radius:12px;pointer-events:none;z-index:2147483647}
+.cf-original{display:none!important}

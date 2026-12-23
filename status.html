@@ -1,0 +1,11 @@
+<!doctype html><meta charset="utf-8"><style>
+body{width:246px;margin:0;padding:18px 20px 22px;font:14px/1.6 system-ui;color:#20324a;background:white}
+b{font-size:16px}p{margin:14px 0}
+div{display:grid;grid-template-columns:1fr 1.2fr 40px;gap:7px}
+button{background:#245c57;color:white;border:none;border-radius:8px;height:40px;font:inherit;cursor:pointer;padding:0}
+button:hover{background:#194842}#scan{grid-column:1/-1}
+#collapse{display:grid;place-items:center;background:white;border:1.5px solid #121820}
+#collapse:before{content:"";width:26px;height:26px;border:1.5px solid #223653;border-radius:50%}
+#collapse:hover{background:#e4f3f0}#collapse:active:before{background:#245c57}
+</style>
+<b>ChatFold · 0.1.4</b><p id="info" role="status">检测中…</p><div><button id="scan">开启阅读模式</button><button id="restore">显示原页</button><button id="pick">手动选标题</button><button id="collapse" title="一键折叠所有标题" aria-label="一键折叠所有标题"></button></div><script src="status.js"></script>
